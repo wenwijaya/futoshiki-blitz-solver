@@ -19,7 +19,8 @@ A work queue propagates three deductions to a fixed point:
 
 Search then branches on the undecided cell with the fewest values
 left (ties broken by inequality degree), copying the small domain
-list for each guess.  Everything is deterministic.
+list for each guess.  Everything is deterministic, and the only
+files written are the answer files described above.
 """
 
 import os
